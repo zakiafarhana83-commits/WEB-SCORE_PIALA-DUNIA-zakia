@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIFA 2026 Predictor</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">🏆 FIFA 2026 Predictor</a>
+            <button class="hamburger" id="hamburger">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="jadwal.html">Jadwal 16 Besar</a></li>
+                <li><a href="tebak.html">Tebak Skor</a></li>
+                <li><a href="juara.html">Tebak Juara</a></li>
+                <li><a href="bracket.html">Bagan Fase Gugur</a></li>
+                <li><a href="papan-poin.html">Papan Peringkat</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="header-section">
+            <h1>FIFA WORLD CUP 2026</h1>
+            <p class="sub-title">Tebak Skor & Juara Dunia</p>
+            <p class="deskripsi">Prediksi Piala Dunia dengan tampilan premium dan efek emas berkilau ✨</p>
+            <div class="countdown-box">
+                <span id="hitungMundur">17 Hari 17 Jam 17 Menit 47 Detik</span>
+            </div>
+        </div>
+
+        <div class="statistik-grid">
+            <div class="stat-card">
+                <h2 id="totalPrediksi">0</h2>
+                <p>Total Prediksi</p>
+            </div>
+            <div class="stat-card">
+                <h2 id="totalJuara">0</h2>
+                <p>Tebakan Juara</p>
+            </div>
+            <div class="stat-card">
+                <h2>48</h2>
+                <p>Tim Peserta</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>📅 Jadwal Babak 16 Besar</h2>
+            <div id="daftarJadwal"></div>
+        </div>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

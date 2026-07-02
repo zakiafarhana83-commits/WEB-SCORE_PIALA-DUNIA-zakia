@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bagan Fase Gugur - FIFA 2026</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* === GAYA KHUSUS BAGAN === */
+        .bagan-wrapper {
+            overflow-x: auto;
+            padding: 1.5rem 0;
+        }
+
+        .bagan {
+            display: flex;
+            gap: 2.5rem;
+            min-width: 950px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .babak {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            gap: 2.5rem;
+        }
+
+        .judul-babak {
+            text-align: center;
+            color: #F9D423;
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+
+        .kotak-pertandingan {
+            background: #0A0E27;
+            border: 1px solid #242E5C;
+            border-radius: 10px;
+            padding: 1rem;
+            min-width: 150px;
+            text-align: center;
+            transition: all 0.2s ease;
+        }
+
+        .kotak-pertandingan:hover {
+            border-color: #F9D423;
+            box-shadow: 0 0 10px rgba(249, 212, 35, 0.15);
+        }
+
+        .kotak-juara {
+            border: 2px solid #F9D423;
+            background: rgba(249, 212, 35, 0.1);
+            box-shadow: 0 0 20px rgba(249, 212, 35, 0.3);
+        }
+
+        .tim {
+            font-weight: 500;
+            margin: 0.3rem 0;
+        }
+
+        .pemisah {
+            color: #949DD9;
+            font-weight: bold;
+            margin: 0.5rem 0;
+        }
+
+        .input-tim {
+            width: 100%;
+            background: #131B3F;
+            border: 1px solid #242E5C;
+            border-radius: 6px;
+            padding: 0.5rem;
+            text-align: center;
+            color: #F9D423;
+            font-weight: 600;
+            margin-top: 0.6rem;
+        }
+
+        .input-tim:focus {
+            outline: none;
+            border-color: #F9D423;
+            box-shadow: 0 0 0 2px rgba(249, 212, 35, 0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- === NAVIGASI === -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">🏆 FIFA 2026 Predictor</a>
+            <button class="hamburger" id="hamburger">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="jadwal.html">Jadwal 16 Besar</a></li>
+                <li><a href="tebak.html">Tebak Skor</a></li>
+                <li><a href="juara.html">Tebak Juara</a></li>
+                <li><a href="bracket.html">Bagan Fase Gugur</a></li>
+                <li><a href="papan-poin.html">Papan Peringkat</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- === KONTEN UTAMA === -->
+    <main class="container">
+        <div class="header-section">
+            <h1>📊 Bagan Fase Gugur</h1>
+            <p class="deskripsi">Prediksi tim yang akan lolos ke setiap babak hingga menjadi juara dunia</p>
+        </div>
+
+        <div class="card">
+            <div class="bagan-wrapper">
+                <div class="bagan">
+
+                    <!-- BABAK 16 BESAR -->
+                    <div class="babak">
+                        <div class="judul-babak">16 Besar</div>
+                        <div class="kotak-pertandingan">
+                            <div class="tim">Argentina 🇦🇷</div>
+                            <div class="pemisah">VS</div>
+                            <div class="tim">Amerika Serikat 🇺🇸</div>
+                            <input type="text" class="input-tim" id="b16-1" placeholder="Pemenang">
+                        </div>
+                        <div class="kotak-pertandingan">
+                            <div class="tim">Brasil 🇧🇷</div>
+                            <div class="pemisah">VS</div>
+                            <div class="tim">Jepang 🇯🇵</div>
+                            <input type="text" class="input-tim" id="b16-2" placeholder="Pemenang">
+                        </div>
+                        <div class="kotak-pertandingan">
+                            <div class="tim">Prancis 🇫🇷</div>
+                            <div class="pemisah">VS</div>
+                            <div class="tim">Meksiko 🇲🇽</div>
+                            <input type="text" class="input-tim" id="b16-3" placeholder="Pemenang">
+                        </div>
+                        <div class="kotak-pertandingan">
+                            <div class="tim">Inggris 🇬🇧</div>
+                            <div class="pemisah">VS</div>
+                            <div class="tim">Portugal 🇵🇹</div>
+                            <input type="text" class="input-tim" id="b16-4" placeholder="Pemenang">
+                        </div>
+                        <div class="kotak-pertandingan">
+                            <div class="tim">Jerman 🇩🇪</div>
+                            <div class="pemisah">VS</div>
+                            <div class="tim">Maroko 🇲🇦</div>
+                            <input type="text" class="input-tim" id="b16-5" placeholder="Pemenang">
+                        </div>
+                        <div class="kotak-pertandingan">
+                            <div class="tim">Spanyol 🇪🇸</div>
+                            <div class="pemisah">VS</div>
+                            <div class="tim">Uruguay 🇺🇾</div>
+                            <input type="text" class="input-tim" id="b16-6" placeholder="Pemenang">
+                        </div>
+                        <div class="kotak-pertandingan">
+                            <div class="tim">Belanda 🇳🇱</div>
+                            <div class="pemisah">VS</div>
+                            <div class="tim">Senegal 🇸🇳</div>
+                            <input type="text" class="input-tim" id="b16-7" placeholder="Pemenang">
+                        </div>
+                        <div class="kotak-pertandingan">
+                            <div class="tim">Italia 🇮🇹</div>
+                            <div class="pemisah">VS</div>
+                            <div class="tim">Kroasia 🇭🇷</div>
+                            <input type="text" class="input-tim" id="b16-8" placeholder="Pemenang">
+                        </div>
+                    </div>
+
+                    <!-- BABAK 8 BESAR -->
+                    <div class="babak">
+                        <div class="judul-babak">8 Besar</div>
+                        <div class="kotak-pertandingan">
+                            <input type="text" class="input-tim" id="b8-1" placeholder="Tim 1">
+                            <div class="pemisah">VS</div>
+                            <input type="text" class="input-tim" id="b8-2" placeholder="Tim 2">
+                            <input type="text" class="input-tim" id="b8-p1" placeholder="Pemenang">
+                        </div>
+                        <div class="kotak-pertandingan">
+                            <input type="text" class="input-tim" id="b8-3" placeholder="Tim 1">
+                            <div class="pemisah">VS</div>
+                            <input type="text" class="input-tim" id="b8-4" placeholder="Tim 2">
+                            <input type="text" class="input-tim" id="b8-p2" placeholder="Pemenang">
+                        </div>
+                        <div class="kotak-pertandingan">
+                            <input type="text" class="input-tim" id="b8-5" placeholder="Tim 1">
+                            <div class="pemisah">VS</div>
+                            <input type="text" class="input-tim" id="b8-6" placeholder="Tim 2">
+                            <input type="text" class="input-tim" id="b8-p3" placeholder="Pemenang">
+                        </div>
+                        <div class="kotak-pertandingan">
+                            <input type="text" class="input-tim" id="b8-7" placeholder="Tim 1">
+                            <div class="pemisah">VS</div>
+                            <input type="text" class="input-tim" id="b8-8" placeholder="Tim 2">
+                            <input type="text" class="input-tim" id="b8-p4" placeholder="Pemenang">
+                        </div>
+                    </div>
+
+                    <!-- SEMIFINAL -->
+                    <div class="babak">
+                        <div class="judul-babak">Semifinal</div>
+                        <div class="kotak-pertandingan">
+                            <input type="text" class="input-tim" id="bs-1" placeholder="Tim 1">
+                            <div class="pemisah">VS</div>
+                            <input type="text" class="input-tim" id="bs-2" placeholder="Tim 2">
+                            <input type="text" class="input-tim" id="bs-p1" placeholder="Pemenang">
+                        </div>
+                        <div class="kotak-pertandingan">
+                            <input type="text" class="input-tim" id="bs-3" placeholder="Tim 1">
+                            <div class="pemisah">VS</div>
+                            <input type="text" class="input-tim" id="bs-4" placeholder="Tim 2">
+                            <input type="text" class="input-tim" id="bs-p2" placeholder="Pemenang">
+                        </div>
+                    </div>
+
+                    <!-- FINAL & JUARA -->
+                    <div class="babak">
+                        <div class="judul-babak">Final</div>
+                        <div class="kotak-pertandingan">
+                            <input type="text" class="input-tim" id="bf-1" placeholder="Tim 1">
+                            <div class="pemisah">VS</div>
+                            <input type="text" class="input-tim" id="bf-2" placeholder="Tim 2">
+                        </div>
+                        <div class="kotak-pertandingan kotak-juara">
+                            <div style="font-size: 1.1rem; font-weight: bold; color: #F9D423; margin-bottom: 0.5rem;">🏆 JUARA</div>
+                            <input type="text" class="input-tim" id="juara-1" placeholder="Tim Juara">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- TOMBOL SIMPAN -->
+            <div style="text-align: center; margin-top: 2.5rem;">
+                <button onclick="simpanBaganFase()" class="btn-hijau" style="max-width: 280px;">💾 Simpan Semua Prediksi</button>
+                <div id="pesanBagan" class="pesan mt-2"></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- === JAVASCRIPT === -->
+    <script>
+        // Fungsi untuk menyimpan data bagan ke penyimpanan lokal
+        function simpanBaganFase() {
+            const dataBagan = {
+                babak16: {
+                    p1: document.getElementById('b16-1').value.trim(),
+                    p2: document.getElementById('b16-2').value.trim(),
+                    p3: document.getElementById('b16-3').value.trim(),
+                    p4: document.getElementById('b16-4').value.trim(),
+                    p5: document.getElementById('b16-5').value.trim(),
+                    p6: document.getElementById('b16-6').value.trim(),
+                    p7: document.getElementById('b16-7').value.trim(),
+                    p8: document.getElementById('b16-8').value.trim()
+                },
+                babak8: {
+                    t1: document.getElementById('b8-1').value.trim(),
+                    t2: document.getElementById('b8-2').value.trim(),
+                    t3: document.getElementById('b8-3').value.trim(),
+                    t4: document.getElementById('b8-4').value.trim(),
+                    t5: document.getElementById('b8-5').value.trim(),
+                    t6: document.getElementById('b8-6').value.trim(),
+                    t7: document.getElementById('b8-7').value.trim(),
+                    t8: document.getElementById('b8-8').value.trim(),
+                    p1: document.getElementById('b8-p1').value.trim(),
+                    p2: document.getElementById('b8-p2').value.trim(),
+                    p3: document.getElementById('b8-p3').value.trim(),
+                    p4: document.getElementById('b8-p4').value.trim()
+                },
+                semifinal: {
+                    t1: document.getElementById('bs-1').value.trim(),
+                    t2: document.getElementById('bs-2').value.trim(),
+                    t3: document.getElementById('bs-3').value.trim(),
+                    t4: document.getElementById('bs-4').value.trim(),
+                    p1: document.getElementById('bs-p1').value.trim(),
+                    p2: document.getElementById('bs-p2').value.trim()
+                },
+                final: {
+                    t1: document.getElementById('bf-1').value.trim(),
+                    t2: document.getElementById('bf-2').value.trim(),
+                    juara: document.getElementById('juara-1').value.trim()
+                },
+                waktuSimpan: new Date().toLocaleString()
+            };
+
+            // Simpan ke localStorage
+            localStorage.setItem('dataBaganFase', JSON.stringify(dataBagan));
+
+            // Tampilkan pesan sukses
+            const pesan = document.getElementById('pesanBagan');
+            pesan.textContent = '✅ Prediksi bagan berhasil disimpan!';
+            pesan.className = 'pesan sukses';
+
+            // Hilangkan pesan setelah 3 detik
+            setTimeout(() => {
+                pesan.textContent = '';
+                pesan.className = 'pesan';
+            }, 3000);
+        }
+
+        // Muat data yang sudah tersimpan saat halaman dibuka
+        window.addEventListener('load', () => {
+            const dataTersimpan = localStorage.getItem('dataBaganFase');
+            if (dataTersimpan) {
+                const data = JSON.parse(dataTersimpan);
+
+                // Isi babak 16 besar
+                document.getElementById('b16-1').value = data.babak16.p1 || '';
+                document.getElementById('b16-2').value = data.babak16.p2 || '';
+                document.getElementById('b16-3').value = data.babak16.p3 || '';
+                document.getElementById('b16-4').value = data.babak16.p4 || '';
+                document.getElementById('b16-5').value = data.babak16.p5 || '';
+                document.getElementById('b16-6').value = data.babak16.p6 || '';
+                document.getElementById('b16-7').value = data.babak16.p7 || '';
+                document.getElementById('b16-8').value = data.babak16.p8 || '';
+
+                // Isi babak 8 besar
+                document.getElementById('b8-1').value = data.babak8.t1 || '';
+                document.getElementById('b8-2').value = data.babak8.t2 || '';
+                document.getElementById('b8-3').value = data.babak8.t3 || '';
+                document.getElementById('b8-4').value = data.babak8.t4 || '';
+                document.getElementById('b8-5').value = data.babak8.t5 || '';
+                document.getElementById('b8-6').value = data.babak8.t6 || '';
+                document.getElementById('b8-7').value = data.babak8.t7 || '';
+                document.getElementById('b8-8').value = data.babak8.t8 || '';
+                document.getElementById('b8-p1').value = data.babak8.p1 || '';
+                document.getElementById('b8-p2').value = data.babak8.p2 || '';
+                document.getElementById('b8-p3').value = data.babak8.p3 || '';
+                document.getElementById('b8-p4').value = data.babak8.p4 || '';
+
+                // Isi semifinal
+                document.getElementById('bs-1').value = data.semifinal.t1 || '';
+                document.getElementById('bs-2').value = data.semifinal.t2 || '';
+                document.getElementById('bs-3').value = data.semifinal.t3 || '';
+                document.getElementById('bs-4').value = data.semifinal.t4 || '';
+                document.getElementById('bs-p1').value = data.semifinal.p1 || '';
+                document.getElementById('bs-p2').value = data.semifinal.p2 || '';
+
+                // Isi final dan juara
+                document.getElementById('bf-1').value = data.final.t1 || '';
+                document.getElementById('bf-2').value = data.final.t2 || '';
+                document.getElementById('juara-1').value = data.final.juara || '';
+            }
+
+            // Fungsi menu hamburger
+            const hamburger = document.getElementById('hamburger');
+            const navLinks = document.getElementById('navLinks');
+            if (hamburger) {
+                hamburger.addEventListener('click', () => navLinks.classList.toggle('active'));
+            }
+        });
+    </script>
+
+</body>
+</html>

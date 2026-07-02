@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal Pertandingan - FIFA 2026</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigasi -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">🏆 FIFA 2026 Predictor</a>
+            <button class="hamburger" id="hamburger">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="jadwal.html">Jadwal 16 Besar</a></li>
+                <li><a href="tebak.html">Tebak Skor</a></li>
+                <li><a href="juara.html">Tebak Juara</a></li>
+                <li><a href="bracket.html">Bagan Fase Gugur</a></li>
+                <li><a href="papan-poin.html">Papan Peringkat</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Konten Halaman Jadwal -->
+    <main class="container">
+        <div class="header-section">
+            <h1>📅 Jadwal Babak 16 Besar</h1>
+            <p class="deskripsi">Daftar lengkap pertandingan Piala Dunia 2026</p>
+        </div>
+
+        <div class="card">
+            <table class="tabel-jadwal">
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Pertandingan</th>
+                        <th>Tanggal</th>
+                        <th>Waktu</th>
+                        <th>Lokasi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>🇦🇷 Argentina vs 🇺🇸 Amerika Serikat</td>
+                        <td>12 Juli 2026</td>
+                        <td>02:00 WIB</td>
+                        <td>Stadion Dallas</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>🇧🇷 Brasil vs 🇯🇵 Jepang</td>
+                        <td>12 Juli 2026</td>
+                        <td>06:00 WIB</td>
+                        <td>Stadion Los Angeles</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>🇫🇷 Prancis vs 🇲🇽 Meksiko</td>
+                        <td>13 Juli 2026</td>
+                        <td>02:00 WIB</td>
+                        <td>Stadion Houston</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>🇬🇧 Inggris vs 🇵🇹 Portugal</td>
+                        <td>13 Juli 2026</td>
+                        <td>06:00 WIB</td>
+                        <td>Stadion New York</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>🇩🇪 Jerman vs 🇲🇦 Maroko</td>
+                        <td>14 Juli 2026</td>
+                        <td>02:00 WIB</td>
+                        <td>Stadion Atlanta</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>🇪🇸 Spanyol vs 🇺🇾 Uruguay</td>
+                        <td>14 Juli 2026</td>
+                        <td>06:00 WIB</td>
+                        <td>Stadion Miami</td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>🇳🇱 Belanda vs 🇸🇳 Senegal</td>
+                        <td>15 Juli 2026</td>
+                        <td>02:00 WIB</td>
+                        <td>Stadion Seattle</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>🇮🇹 Italia vs 🇭🇷 Kroasia</td>
+                        <td>15 Juli 2026</td>
+                        <td>06:00 WIB</td>
+                        <td>Stadion Toronto</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="card">
+            <h2>ℹ️ Keterangan</h2>
+            <ul style="padding-left: 1.5rem; line-height: 1.8; color: #E0E6FF;">
+                <li>Waktu yang tertera menggunakan Waktu Indonesia Barat (WIB)</li>
+                <li>Jadwal dapat berubah sewaktu-waktu menurut pengumuman resmi FIFA</li>
+                <li>Klik menu <strong>Tebak Skor</strong> untuk memasukkan prediksi Anda</li>
+            </ul>
+        </div>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+
+    <script>
+        const hamburger = document.getElementById("hamburger");
+        const navLinks = document.getElementById("navLinks");
+        if (hamburger) {
+            hamburger.addEventListener("click", () => navLinks.classList.toggle("active"));
+        }
+    </script>
+</body>
+</html>

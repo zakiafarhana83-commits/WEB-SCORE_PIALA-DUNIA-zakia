@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papan Peringkat</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">🏆 FIFA 2026 Predictor</a>
+            <button class="hamburger" id="hamburger">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="jadwal.html">Jadwal 16 Besar</a></li>
+                <li><a href="tebak.html">Tebak Skor</a></li>
+                <li><a href="juara.html">Tebak Juara</a></li>
+                <li><a href="bracket.html">Bagan Fase Gugur</a></li>
+                <li><a href="papan-poin.html">Papan Peringkat</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="card">
+            <h2>🥇 Papan Peringkat</h2>
+            <table class="table-leader">
+                <thead>
+                    <tr>
+                        <th>Peringkat</th>
+                        <th>Nama</th>
+                        <th>Jumlah Tebakan</th>
+                        <th>Total Poin</th>
+                    </tr>
+                </thead>
+                <tbody id="isiPapan">
+                    <tr><td colspan="4">Belum ada data tebakan</td></tr>
+                </tbody>
+            </table>
+            <button onclick="hapusSemuaData()" class="btn-merah mt-3">Hapus Semua Data</button>
+        </div>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

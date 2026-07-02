@@ -1,0 +1,505 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+}
+
+body {
+    background-color: #0A0E27;
+    color: #E0E6FF;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1.2rem;
+}
+
+.mt-2 { margin-top: 1rem; }
+.mt-3 { margin-top: 1.8rem; }
+
+/* === ANIMASI KILAUAN EMAS === */
+@keyframes shine {
+    0% { background-position: -200%; }
+    100% { background-position: 200%; }
+}
+
+/* === NAVIGASI === */
+.navbar {
+    background: #131B3F;
+    padding: 1.2rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.4);
+    border-bottom: 1px solid #242E5C;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #F9D423;
+    font-size: 1.4rem;
+    font-weight: 700;
+    text-decoration: none;
+    text-shadow: 0 0 10px rgba(249, 212, 35, 0.4);
+    position: relative;
+    overflow: hidden;
+}
+
+.logo::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(249,212,35,0.4), transparent);
+    background-size: 200% 100%;
+    animation: shine 5s linear infinite;
+}
+
+.hamburger {
+    font-size: 1.6rem;
+    background: transparent;
+    border: none;
+    color: #F9D423;
+    cursor: pointer;
+    display: block;
+    transition: transform 0.2s;
+}
+
+.hamburger:active {
+    transform: scale(0.9);
+}
+
+.nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #131B3F;
+    display: none;
+    flex-direction: column;
+    list-style: none;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+
+.nav-links li a {
+    display: block;
+    padding: 1rem 1.5rem;
+    color: #E0E6FF;
+    text-decoration: none;
+    border-bottom: 1px solid #242E5C;
+    transition: all 0.25s ease;
+}
+
+.nav-links li a:hover {
+    background: #1E295F;
+    color: #F9D423;
+    padding-left: 2rem;
+}
+
+.nav-links.active {
+    display: flex;
+}
+
+/* === KONTEN UTAMA === */
+main {
+    padding: 2.5rem 0;
+}
+
+.header-section {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.header-section h1 {
+    font-size: 2.4rem;
+    color: #F9D423;
+    text-shadow: 0 0 20px rgba(249, 212, 35, 0.5);
+    margin-bottom: 0.6rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.header-section h1::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,230,100,0.5), transparent);
+    background-size: 200% 100%;
+    animation: shine 6s linear infinite;
+}
+
+.sub-title {
+    font-size: 1.6rem;
+    color: #E0E6FF;
+    margin-bottom: 0.5rem;
+}
+
+.deskripsi {
+    color: #949DD9;
+    font-size: 1.05rem;
+    margin-bottom: 1.8rem;
+}
+
+.countdown-box {
+    background: linear-gradient(135deg, #131B3F 0%, #1E295F 100%);
+    border: 1px solid #F9D423;
+    border-radius: 16px;
+    padding: 1.2rem 2rem;
+    font-size: 1.3rem;
+    color: #F9D423;
+    display: inline-block;
+    box-shadow: 0 0 15px rgba(249, 212, 35, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+.countdown-box::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(249,212,35,0.2), transparent);
+    background-size: 200% 100%;
+    animation: shine 8s linear infinite;
+}
+
+/* === KARTU STATISTIK === */
+.statistik-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.stat-card {
+    background: #131B3F;
+    border-radius: 16px;
+    padding: 1.8rem;
+    text-align: center;
+    border-left: 4px solid #F9D423;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    transition: transform 0.2s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #F9D423, transparent);
+    background-size: 200% 100%;
+    animation: shine 4s linear infinite;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(249, 212, 35, 0.15);
+}
+
+.stat-card h2 {
+    font-size: 2.8rem;
+    color: #F9D423;
+    margin-bottom: 0.5rem;
+}
+
+.stat-card p {
+    color: #949DD9;
+    font-size: 1.1rem;
+}
+
+/* === KARTU & TABEL === */
+.card {
+    background: #131B3F;
+    border-radius: 20px;
+    padding: 2rem;
+    margin-bottom: 2.5rem;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    border: 1px solid #242E5C;
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #F9D423, transparent);
+    background-size: 200% 100%;
+    animation: shine 5s linear infinite;
+}
+
+.card h2 {
+    text-align: center;
+    margin-bottom: 1.8rem;
+    color: #F9D423;
+    font-size: 1.7rem;
+}
+
+.tabel-jadwal {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.tabel-jadwal th, .tabel-jadwal td {
+    padding: 1.2rem;
+    text-align: left;
+    border-bottom: 1px solid #242E5C;
+}
+
+.tabel-jadwal th {
+    background: #1E295F;
+    color: #F9D423;
+    font-weight: 600;
+}
+
+.tabel-jadwal tr:hover {
+    background: #1A244E;
+}
+
+/* === FORM INPUT === */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.6rem;
+    font-weight: 500;
+    color: #E0E6FF;
+}
+
+input, select {
+    width: 100%;
+    padding: 1rem 1.2rem;
+    background: #0A0E27;
+    border: 1px solid #242E5C;
+    border-radius: 12px;
+    color: #E0E6FF;
+    font-size: 1.05rem;
+    transition: all 0.25s ease;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #F9D423;
+    box-shadow: 0 0 0 3px rgba(249, 212, 35, 0.2);
+}
+
+.form-row {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.vs {
+    font-weight: bold;
+    font-size: 1.4rem;
+    color: #F9D423;
+}
+
+/* === TOMBOL === */
+.btn-biru {
+    width: 100%;
+    padding: 1.1rem;
+    background: linear-gradient(135deg, #2563EB 0%, #3B82F6 100%);
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-size: 1.15rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-biru::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    background-size: 200% 100%;
+    animation: shine 6s linear infinite;
+}
+
+.btn-biru:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(37, 99, 235, 0.4);
+}
+
+.btn-hijau {
+    width: 100%;
+    padding: 1.1rem;
+    background: linear-gradient(135deg, #7C3AED 0%, #A855F7 100%);
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-size: 1.15rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 10px rgba(124, 58, 237, 0.25);
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-hijau::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    background-size: 200% 100%;
+    animation: shine 6s linear infinite;
+}
+
+.btn-hijau:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(124, 58, 237, 0.4);
+}
+
+.btn-merah {
+    padding: 0.9rem 1.8rem;
+    background: #DC2626;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-merah:hover {
+    background: #B91C1C;
+}
+
+/* === Papan Peringkat === */
+.table-leader {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.table-leader th, .table-leader td {
+    padding: 1.2rem;
+    text-align: center;
+    border-bottom: 1px solid #242E5C;
+}
+
+.table-leader th {
+    background: #F9D423;
+    color: #0A0E27;
+    font-weight: 700;
+    position: relative;
+    overflow: hidden;
+}
+
+.table-leader th::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    background-size: 200% 100%;
+    animation: shine 5s linear infinite;
+}
+
+.peringkat-1 {
+    background: rgba(249, 212, 35, 0.15);
+    border-left: 4px solid #F9D423;
+}
+
+.peringkat-2 {
+    background: rgba(224, 230, 255, 0.1);
+    border-left: 4px solid #E0E6FF;
+}
+
+.peringkat-3 {
+    background: rgba(220, 38, 38, 0.1);
+    border-left: 4px solid #DC2626;
+}
+
+/* === Pesan & Footer === */
+.pesan {
+    padding: 1.2rem;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 500;
+}
+
+.sukses {
+    background: rgba(16, 185, 129, 0.15);
+    color: #34D399;
+    border: 1px solid #059669;
+}
+
+.info {
+    background: rgba(249, 212, 35, 0.15);
+    color: #FCD34D;
+    border: 1px solid #F59E0B;
+}
+
+.footer-info {
+    text-align: center;
+    color: #949DD9;
+    padding: 1.5rem;
+    font-size: 0.95rem;
+}
+
+/* === RESPONSIF HP/LAPTOP === */
+@media (min-width: 768px) {
+    .hamburger {
+        display: none;
+    }
+    .nav-links {
+        position: static;
+        display: flex;
+        flex-direction: row;
+        background: transparent;
+        box-shadow: none;
+    }
+    .nav-links li a {
+        border: none;
+        padding: 0 1rem;
+    }
+    .nav-links li a:hover {
+        padding-left: 1rem;
+        background: transparent;
+    }
+}
